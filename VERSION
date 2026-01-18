@@ -1,0 +1,33 @@
+# RAG System
+
+Version: 1.0.0
+
+## Quick Start
+
+```bash
+# Install
+pip install -r requirements.txt
+
+# Set API key
+export OPENAI_API_KEY=your_key
+
+# Run demo
+python demo.py
+
+# Or run with mock data
+python demo.py --mock
+```
+
+## Project Structure
+
+- `rag_app.py` - Main application
+- `document_loader.py` - Document loading
+- `text_splitter.py` - Text splitting
+- `embeddings.py` - Embeddings
+- `vector_store.py` - Vector databases
+- `retrieval.py` - Retrieval strategies
+- `generation.py` - LLM generation
+
+## Credits
+
+Based on LangChain RAG from Scratch tutorial.
